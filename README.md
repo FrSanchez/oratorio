@@ -55,6 +55,8 @@ To add another language, supply a matching content file and UI dictionary in `lo
 
 ## Deployment
 
+`npm run build` increments the patch number in `package.json` (starting at `1.1.0`, the next build is `1.1.1`) and adds `<meta name="app-version" content="…">` to both language pages. Successful builds save the new version in `package.json` and `package-lock.json`. Edit the major and minor numbers in `package.json` manually when needed.
+
 To prepare the site for hosting, use the deployment script. This creates a  folder containing only the production files (excluding tests, documentation, and Git history), which should then be uploaded to your web host.
 
 

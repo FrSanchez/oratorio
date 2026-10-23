@@ -1,6 +1,6 @@
 {
   "name": "oratorio",
-  "version": "1.0.0",
+  "version": "1.1.4",
   "description": "Oratorio de la Virgen de Fátima",
   "main": "js/app.js",
   "scripts": {
