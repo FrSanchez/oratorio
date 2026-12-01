@@ -33,6 +33,13 @@ function copyFolderSync(from, to) {
 }
 
 function build() {
+    const packagePath = path.join(__dirname, '..', 'package.json');
+    const packageData = JSON.parse(fs.readFileSync(packagePath, 'utf8'));
+    const versionParts = /^(\d+)\.(\d+)\.(\d+)$/.exec(packageData.version);
+    if (!versionParts) throw new Error('App version must use major.minor.patch format in package.json.');
+    const version = `${versionParts[1]}.${versionParts[2]}.${BigInt(versionParts[3]) + 1n}`;
+    const lockPath = path.join(__dirname, '..', 'package-lock.json');
+    const lockData = fs.existsSync(lockPath) ? JSON.parse(fs.readFileSync(lockPath, 'utf8')) : null;
     const distDir = 'dist';
     
     // 1. Clean and create dist directory
@@ -61,6 +68,7 @@ function build() {
             .replace(/{{LANG}}/g, config.lang)
             .replace(/{{TITLE}}/g, config.title)
             .replace(/{{DESCRIPTION}}/g, config.description)
+            .replace(/{{VERSION}}/g, version)
             .replace(/{{TIMESTAMP}}/g, timestamp)
             .replace(/{{SHORT_TITLE}}/g, config.shortTitle || config.title)
             .replace(/{{ASSET_PATH}}/g, config.assetPath);
@@ -74,7 +82,14 @@ function build() {
         console.log(`✅ Built ${config.outputPath}`);
     });
 
-    console.log('\n🚀 Build complete! Files are in the /dist folder.');
+    packageData.version = version;
+    fs.writeFileSync(packagePath, JSON.stringify(packageData, null, 2) + '\n');
+    if (lockData) {
+        lockData.version = version;
+        if (lockData.packages?.['']) lockData.packages[''].version = version;
+        fs.writeFileSync(lockPath, JSON.stringify(lockData, null, 2) + '\n');
+    }
+    console.log(`\n🚀 Build ${version} complete! Files are in the /dist folder.`);
 }
 
 build();
