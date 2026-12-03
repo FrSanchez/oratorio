@@ -212,7 +212,22 @@
         container.append(heading);
       }
       section.prayers = content.prayers;
-      appendContent(container, section, ui, index);
+      if (page.songbook) {
+        const contentWrapper = document.createElement('div');
+        contentWrapper.style.display = 'none';
+        appendContent(contentWrapper, section, ui, index);
+        container.append(contentWrapper);
+        const headingElement = container.querySelector('h3');
+        if (headingElement) {
+          headingElement.style.cursor = 'pointer';
+          headingElement.addEventListener('click', () => {
+            const isVisible = contentWrapper.style.display === 'block';
+            contentWrapper.style.display = isVisible ? 'none' : 'block';
+          });
+        }
+      } else {
+        appendContent(container, section, ui, index);
+      }
       return container;
     }));
     elements['closing-symbol'].hidden = !isRosary || routes[current.index] !== 'cierre';
