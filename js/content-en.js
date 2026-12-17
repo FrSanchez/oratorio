@@ -126,9 +126,9 @@
     ],
     "closingPrayers": [
       "For the intentions of the Holy Father, the Archbishop of Seattle, and our parish priest",
-      "Hail Mary, Daughter of God the Father, most pure Virgin before childbirth; into your hands we entrust our faith, that you may enlighten it. Full of grace…",
-      "Hail Mary, Mother of God the Son, most pure Virgin in childbirth; into your hands we entrust our hope, that you may strengthen it. Full of grace…",
-      "Hail Mary, Spouse of God the Holy Spirit, most pure Virgin after childbirth; into your hands we entrust our charity, that you may kindle it. Full of grace…"
+      "Hail Mary, Daughter of God the Father, most pure Virgin before childbirth; into your hands we entrust our faith, that you may enlighten it. Full of grace, the Lord is with thee. Blessed art thou among women, and blessed is the fruit of thy womb, Jesus. Holy Mary, Mother of God, pray for us sinners, now and at the hour of our death. Amen.",
+      "Hail Mary, Mother of God the Son, most pure Virgin in childbirth; into your hands we entrust our hope, that you may strengthen it. Full of grace, the Lord is with thee. Blessed art thou among women, and blessed is the fruit of thy womb, Jesus. Holy Mary, Mother of God, pray for us sinners, now and at the hour of our death. Amen.",
+      "Hail Mary, Spouse of God the Holy Spirit, most pure Virgin after childbirth; into your hands we entrust our charity, that you may kindle it. Full of grace, the Lord is with thee. Blessed art thou among women, and blessed is the fruit of thy womb, Jesus. Holy Mary, Mother of God, pray for us sinners, now and at the hour of our death. Amen."
     ],
     "litanyOpening": [
       "Lord, have mercy.",

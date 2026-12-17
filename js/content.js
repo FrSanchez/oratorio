@@ -126,9 +126,9 @@
     ],
     "closingPrayers": [
       "Por las intenciones del Santo Padre, del arzobispo de Seattle y de nuestro párroco",
-      "Dios te salve, María, Hija de Dios Padre, Virgen purísima antes del parto; en tus manos encomendamos nuestra fe para que la ilumines. Llena eres de gracia…",
-      "Dios te salve, María, Madre de Dios Hijo, Virgen purísima en el parto; en tus manos encomendamos nuestra esperanza para que la alientes. Llena eres de gracia…",
-      "Dios te salve, María, Esposa de Dios Espíritu Santo, Virgen purísima después del parto; en tus manos encomendamos nuestra caridad para que la inflames. Llena eres de gracia…"
+      "Dios te salve, María, Hija de Dios Padre, Virgen purísima antes del parto; en tus manos encomendamos nuestra fe para que la ilumines. Llena eres de gracia; el Señor es contigo. Bendita tú eres entre todas las mujeres, y bendito es el fruto de tu vientre, Jesús.  Santa María, Madre de Dios, ruega por nosotros, pecadores, ahora y en la hora de nuestra muerte. Amén.",
+      "Dios te salve, María, Madre de Dios Hijo, Virgen purísima en el parto; en tus manos encomendamos nuestra esperanza para que la alientes. Llena eres de gracia; el Señor es contigo. Bendita tú eres entre todas las mujeres, y bendito es el fruto de tu vientre, Jesús.  Santa María, Madre de Dios, ruega por nosotros, pecadores, ahora y en la hora de nuestra muerte. Amén.",
+      "Dios te salve, María, Esposa de Dios Espíritu Santo, Virgen purísima después del parto; en tus manos encomendamos nuestra caridad para que la inflames. Llena eres de gracia; el Señor es contigo. Bendita tú eres entre todas las mujeres, y bendito es el fruto de tu vientre, Jesús.  Santa María, Madre de Dios, ruega por nosotros, pecadores, ahora y en la hora de nuestra muerte. Amén."
     ],
     "litanyOpening": [
       "Señor, ten piedad.",
@@ -209,7 +209,7 @@
     "ourLadyFatimaLeader": "Guía: Nuestra Señora de Fátima,",
     "ourLadyFatimaResponse": "Todos: ruega por nosotros.",
     "immaculateHeartLeader": "Guía: Corazón Inmaculado de María,",
-    "immaculateHeartResponse": "Todos: sé la salvación del alma mía.",
+    "immaculateHeartResponse": "Todos: sed la salvación del alma mía.",
     "litanyMercyResponse": "ten piedad de nosotros.",
     "litanyResponse": "ruega por nosotros.",
     "litanyClosing": [
